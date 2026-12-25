@@ -1,0 +1,21 @@
+{
+  "name": "@artifactadsinc/openclaw-artifact-theme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Artifact brand theme for OpenClaw",
+  "type": "module",
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "themes/",
+    "assets/"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.12.20"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}
