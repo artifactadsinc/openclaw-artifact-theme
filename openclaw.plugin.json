@@ -1,0 +1,23 @@
+{
+  "id": "artifact-theme",
+  "name": "Artifact Theme",
+  "description": "Artifact brand theme for the OpenClaw Control UI.",
+  "categories": [
+    "other"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  },
+  "themes": [
+    {
+      "id": "artifact",
+      "name": "Artifact",
+      "description": "Artifact brand from artifact-web: indigo ink, coral focus and selection, cream, hairline grey, Circular Std. Dark mode derived from the same tokens.",
+      "source": "themes/artifact.json",
+      "icons": {
+        "artifact": "assets/artifact-icon.svg"
+      }
+    }
+  ]
+}
